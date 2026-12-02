@@ -1,0 +1,73 @@
+# Build directories
+build/
+build_*/
+*.elf
+*.bin
+*.map
+*.hex
+
+# ESP-IDF
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+*.o
+*.a
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Models (large binary files - use Git LFS or download script)
+firmware/models/*.bin
+firmware/models/*.tflite
+firmware/models/*.onnx
+firmware/models/*.gguf
+
+# SD card contents (runtime data)
+firmware/main/sdcard/
+
+# Partition tables (generated)
+partitions_*.csv
+partition_table/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# KiCad backups
+hardware/kicad/*.bak
+hardware/kicad/*-backups/
+hardware/kicad/*.kicad_prl
+
+# 3D printing
+hardware/3d/*.gcode
+hardware/3d/*.3mf
+
+# Server
+server/__pycache__/
+server/venv/
+server/.env
+server/*.db
+server/logs/

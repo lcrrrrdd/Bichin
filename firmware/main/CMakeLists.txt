@@ -1,0 +1,32 @@
+idf_component_register(
+    SRCS
+        "main.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        freertos
+        driver
+        esp_timer
+        esp_event
+        nvs_flash
+        log
+        spi_flash
+        esp_partition
+        esp_system
+        soc
+        hal
+        esp_adc
+        esp_lcd
+        i2c
+        spi_master
+        sdmmc
+        fatfs
+        wear_levelling
+        xtensa
+    PRIV_REQUIRES
+        esp_rom
+        esp_hw_support
+    EMBED_FILES
+        # Model files will be embedded here if needed
+        # "models/wake_word.tflite"
+)
